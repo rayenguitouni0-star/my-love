@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عالمي الصغير ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#200018,#60002d,#17001b);
+color:white;text-align:center;min-height:100vh;
+padding:35px 18px;
+}
+h1{color:#ff9dbd;font-size:32px}
+.card{
+background:#ffffff15;border:1px solid #ffffff30;
+border-radius:22px;padding:24px;margin:22px auto;
+max-width:430px;
+}
+p{font-size:19px;line-height:1.9}
+button{
+background:#ff548b;color:white;border:0;
+border-radius:14px;padding:14px 22px;
+font-size:17px;margin:8px;cursor:pointer;
+}
+#answer{color:#ffc0d5;font-size:20px;line-height:1.8}
+.heart{font-size:35px;animation:beat 1s infinite}
+@keyframes beat{50%{transform:scale(1.3)}}
+</style>
+</head>
+<body>
+<div class="heart">❤️</div>
+<h1>إلى أجمل إنسانة في عالمي</h1>
+<p>هذا المكان صنعته خصيصاً لكِ ❤️</p>
+
+<div class="card">
+<h2>رسالة لكِ 💌</h2>
+<p>قد لا أستطيع أن أصف لكِ كل ما بداخلي، لكن أريدك أن تعرفي أنكِ شخص مميز جداً بالنسبة لي، وأتمنى أن أكون سبباً في ابتسامتك دائماً.</p>
+</div>
+
+<div class="card">
+<h2>لعبة صغيرة بيننا 🎮</h2>
+<p>كم أحبك؟</p>
+<button onclick="show(1)">كثيراً ❤️</button>
+<button onclick="show(2)">أكثر مما تتخيلين 💗</button>
+<button onclick="show(3)">بلا نهاية ♾️</button>
+<p id="answer"></p>
+</div>
+
+<div class="card">
+<h2>سؤال مهم 😍</h2>
+<p>هل تريدين اكتشاف مفاجأة؟</p>
+<button onclick="document.getElementById('secret').style.display='block'">نعم! 🎁</button>
+<p id="secret" style="display:none;color:#ffb4ce">
+مفاجأتي هي أن وجودك في حياتي شيء أقدّره كثيراً، وأتمنى لكِ السعادة دائماً. ❤️
+</p>
+</div>
+
+<p>صُنع بكل حب ❤️</p>
+
+<script>
+function show(n){
+let a=[
+"أحبك أكثر من كل الكلمات ❤️",
+"أنتِ أغلى من أن تصفك الكلمات 💗",
+"حتى كلمة بلا نهاية لا تكفي لوصف محبتي لكِ ♾️"
+];
+document.getElementById("answer").innerText=a[n-1];
+}
+</script>
+</body>
+</html>
